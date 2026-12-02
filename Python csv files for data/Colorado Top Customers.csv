@@ -1,0 +1,517 @@
+,name,Sale Amount
+0,Gloria Mendoza,7855.66
+1,C.J. Cregg,5006.57
+2,Abbey Bartlet,4605.1900000000005
+3,Lorna Morello,4381.150000000001
+4,Adrian Veidt,4365.77
+5,Monica Geller,4173.74
+6,Vivian Banks,4125.13
+7,Kima Greggs,4096.06
+8,Abby Whelan,3927.1400000000003
+9,Sonny Corinthos,3842.41
+10,Bobby Briggs,3777.04
+11,Principal Weems,3705.21
+12,Betty Ramsey,3657.14
+13,Grace Adler,3584.89
+14,Eleanor Shellstrop,3573.13
+15,Sarah Lynn,3505.68
+16,Nick Newman,3461.0200000000004
+17,Dr. Doofenshmirtz,3436.1600000000003
+18,Bert Cooper,3402.53
+19,Tom H.,3384.57
+20,Captain Sampson,3363.71
+21,Mike Ehrmantraut,3316.16
+22,Todd Chavez,3314.33
+23,Grizz,3300.64
+24,Jean-Luc Picard,3272.0699999999997
+25,Gerri Kellman,3236.65
+26,Nicholas Brody,3233.33
+27,Odo,3231.01
+28,Max Piotrowski,3180.32
+29,Tara M.,3133.0099999999998
+30,Carmela Soprano,3128.0899999999997
+31,Cookie Monster,3103.3900000000003
+32,Jack Abbott,3100.43
+33,Alex Vause,2930.33
+34,Ashley A.,2928.1600000000003
+35,Harry Morgan,2923.4700000000003
+36,Xander Harris,2906.29
+37,Jayne Cobb,2894.6
+38,Peter Quinn,2856.98
+39,Bart,2821.39
+40,R. Geller,2809.76
+41,Benjamin Sisko,2784.17
+42,Joe Keene Jr.,2782.3500000000004
+43,Geordi La Forge,2772.81
+44,Samantha M.,2770.37
+45,Laura Spencer,2765.2400000000002
+46,Josiah Bartlet,2736.02
+47,Ralph Malph,2733.17
+48,Will Bailey,2698.92
+49,Jim H.,2696.74
+50,Jon Snow,2693.88
+51,Anya Jenkins,2667.77
+52,Sharon N.,2665.9500000000003
+53,Ethel Mertz,2662.84
+54,Gary,2645.31
+55,Walter White,2639.0
+56,Rowlf,2621.65
+57,Izzie Stevens,2621.54
+58,Lumen Pierce,2618.7000000000003
+59,Cerie,2615.83
+60,Pamela James,2608.96
+61,Clark County,2592.6800000000003
+62,Dexter Morgan,2590.95
+63,Stringer Bell,2579.2499999999995
+64,Bruh-Man,2567.5099999999998
+65,The Lone Gunmen,2566.41
+66,Krusty,2534.23
+67,Jason Morgan,2488.7700000000004
+68,Mrs. Trumbull,2480.0499999999997
+69,John Doggett,2475.0699999999997
+70,BoJack Horseman,2473.75
+71,Cordelia Chase,2467.21
+72,Wednesday Addams,2464.85
+73,J. Lannister,2411.27
+74,Gus Fring,2407.11
+75,Miles O'Brien,2393.47
+76,Ben Linus,2392.94
+77,Fitzgerald Grant,2372.17
+78,Ben Chang,2358.05
+79,Rebecca Howe,2346.48
+80,Kat Hernandez,2345.2200000000003
+81,Inara Serra,2336.57
+82,Jodie L.,2292.86
+83,Smith Jerrod,2283.17
+84,Kendall Roy,2272.84
+85,David Rosen,2264.41
+86,Al Delvecchio,2260.1000000000004
+87,Maria LaGuerta,2256.73
+88,Greg Hirsch,2231.13
+89,Sheneneh,2227.26
+90,Big Bird,2220.4300000000003
+91,Elizabeth W.,2210.63
+92,Leo McGarry,2199.81
+93,SpongeBob SquarePants,2198.17
+94,Lady Elaine,2186.93
+95,Dale Cooper,2178.29
+96,Carlton B.,2172.37
+97,Kim Wexler,2161.22
+98,Miles Webber,2134.3599999999997
+99,Meadow Soprano,2131.17
+100,Mr. Burns,2117.42
+101,Charlie Young,2114.99
+102,Kevin M.,2105.26
+103,Skyler W.,2097.88
+104,Karen Walker,2076.46
+105,K. McClanahan,2075.31
+106,Nicky B.,2063.52
+107,Jimmy McNulty,2062.0
+108,Ashley B.,2052.72
+109,Cristina Yang,2037.7199999999998
+110,Frasier Crane,2035.23
+111,Count von Count,2030.03
+112,Fara S.,2027.5099999999998
+113,Hoban Washburne,1995.6499999999999
+114,Victoria N.,1995.5900000000001
+115,Elaine Benes,1988.15
+116,Alex Karev,1981.94
+117,Liz Lemon,1979.92
+118,Dayanara Diaz,1976.0
+119,Lindsay F.,1963.89
+120,Frank Rossitano,1959.8999999999999
+121,Jazz,1953.1
+122,Gayle,1946.2000000000003
+123,Chef Brockett,1943.0399999999997
+124,Cal Abar,1918.6499999999999
+125,Ernie,1907.4199999999998
+126,Michael Bluth,1904.59
+127,Phyllis S.,1900.1399999999999
+128,Lexi Howard,1870.73
+129,Gunther,1868.9
+130,Lucas S.,1863.3700000000001
+131,Zoe Washburne,1857.46
+132,Hannah McKay,1856.0300000000002
+133,Cyrus Beene,1836.76
+134,Carrie Mathison,1835.0099999999998
+135,Shelly Johnson,1830.9899999999998
+136,Vanessa K.,1821.4299999999998
+137,Coach,1815.7599999999998
+138,Roger Sterling,1810.6000000000001
+139,Worf,1807.16
+140,Homer S.,1798.06
+141,Spike,1790.2
+142,Andy B.,1772.1399999999999
+143,Stan Walker,1767.72
+144,Potsie W.,1757.8000000000002
+145,Joan Holloway,1756.42
+146,Ron Swanson,1748.27
+147,Miranda Hobbes,1741.83
+148,Nate Jacobs,1734.95
+149,Shiv Roy,1729.0700000000002
+150,Tasha Yar,1727.26
+151,Wade Tillman,1700.7799999999997
+152,Rosita,1699.34
+153,Uncle Fester,1699.1499999999999
+154,Dawn Summers,1689.65
+155,Guinan,1673.1399999999999
+156,Shepherd Book,1659.8200000000002
+157,Mr. Big,1657.4
+158,Hank Schrader,1653.32
+159,Pam Beesly,1650.0900000000001
+160,Kramer,1638.8700000000001
+161,Will Reeves,1632.99
+162,Vince D'Angelo,1623.35
+163,Cedric Daniels,1618.91
+164,Tobias Funke,1618.51
+165,H. Schrader,1602.41
+166,Chidi Anagonye,1585.6000000000001
+167,Vicky,1579.38
+168,Squidward Tentacles,1575.9599999999998
+169,Aidan Shaw,1570.16
+170,Ned Flanders,1561.21
+171,Pugsley A.,1544.14
+172,Sandy Cheeks,1542.6
+173,Dana Scully,1535.92
+174,Callie Torres,1531.24
+175,Annie Edison,1520.8400000000001
+176,Little Ricky,1518.84
+177,Hugo Reyes,1518.14
+178,Piper Chapman,1506.65
+179,Lilith S.,1505.06
+180,Hilary B.,1501.86
+181,Oscar M.,1492.35
+182,Geoffrey,1488.95
+183,Sam McCall,1474.52
+184,Tyrion L.,1457.17
+185,Saul Goodman,1452.18
+186,Stanley H.,1451.4599999999998
+187,Dana B.,1441.6
+188,Xavier Thorpe,1434.01
+189,Sergeant Wilson,1430.16
+190,Jake P.,1425.83
+191,Tracy,1421.92
+192,Harry Crane,1413.18
+193,Stan Z.,1411.1699999999998
+194,Bran Stark,1408.81
+195,Mellie Grant,1408.01
+196,Jackson Avery,1400.14
+197,Red Scare,1398.6
+198,Martin Payne,1389.8400000000001
+199,Diane Nguyen,1381.57
+200,Bibby,1376.29
+201,Lucille Bluth,1372.41
+202,Gonzo,1368.14
+203,Kate Austen,1360.26
+204,Jason Mendoza,1359.46
+205,Suzanne Warren,1346.49
+206,Bunk Moreland,1345.07
+207,Ken Cosgrove,1342.18
+208,Sophia Petrillo,1326.6
+209,Sergeant Kramer,1325.08
+210,Avon Barksdale,1321.78
+211,Chief Wiggum,1309.81
+212,Philip Banks,1307.8
+213,Rose Nylund,1303.99
+214,William Riker,1299.55
+215,Deanna Troi,1297.49
+216,Lady Aberlin,1297.33
+217,Dorothy Zbornak,1295.73
+218,Marion C.,1293.8799999999999
+219,Samwell T.,1287.42
+220,Janice,1278.53
+221,Kira Nerys,1269.94
+222,Deep Throat,1262.08
+223,Linda Flynn-Fletcher,1257.17
+224,Bad Janet,1234.59
+225,Marcia Roy,1233.01
+226,Vince Masuka,1228.18
+227,Cassie Howard,1216.63
+228,Lieutenant Duffy,1213.13
+229,Jadzia Dax,1211.74
+230,Willow R.,1209.76
+231,Jimmy Pesto,1192.1200000000001
+232,Mrs. Columbo,1178.41
+233,Gina Waters,1171.04
+234,Arthur Fonzarelli,1166.53
+235,George Bluth Sr.,1159.26
+236,Enid Sinclair,1158.8400000000001
+237,Cole Brown,1133.64
+238,Angel,1129.14
+239,Leland Palmer,1120.83
+240,Malcolm Reynolds,1115.72
+241,Adam Newman,1113.1
+242,Will Truman,1110.69
+243,Jake Ballard,1100.59
+244,Jesse Pinkman,1099.32
+245,Ann Veal,1099.25
+246,Cristian,1098.5
+247,Silvio Dante,1091.6599999999999
+248,Vanessa D.,1089.17
+249,Donna Hayward,1088.5700000000002
+250,Trent Lane,1086.74
+251,Michael,1085.97
+252,Sayid Jarrah,1076.74
+253,Debra Morgan,1067.49
+254,Lydia Rodarte-Quayle,1061.01
+255,Mindy St. Claire,1047.5300000000002
+256,Data,1041.6
+257,Abed Nadir,1039.68
+258,Lydia R.,1036.08
+259,Cersei L.,1034.99
+260,Marlo Stanfield,1032.04
+261,Leslie Knope,1027.38
+262,Patrick Star,1026.22
+263,Terry J.,1025.31
+264,Elmo,1022.05
+265,Samantha Jones,1018.86
+266,Thomas M.,1017.01
+267,Diane Chambers,1014.29
+268,Bianca B.,1012.4100000000001
+269,David Puddy,1005.0899999999999
+270,Charlotte York,988.71
+271,Rachel,985.54
+272,Pete Hornberger,983.0799999999999
+273,Tasha Jefferson,982.94
+274,Beatrice Horseman,982.88
+275,Roman Roy,980.9
+276,Lady Trieu,979.8800000000001
+277,Toby Ziegler,972.3
+278,Skyler White,963.41
+279,Woody Boyd,962.97
+280,Chachi A.,957.82
+281,Mr. Peanutbutter,954.1299999999999
+282,Sun Kwon,952.06
+283,Elliot,947.1400000000001
+284,Statler,940.12
+285,Oscar the Grouch,926.2400000000001
+286,King Friday,908.46
+287,Jenna Maroney,899.8
+288,Dr. Melfi,897.25
+289,Michael Scott,887.89
+290,Grover,874.63
+291,Eleven,872.02
+292,Kaylee Frye,865.24
+293,Isabella G.,856.44
+294,Nikki N.,856.16
+295,Marcus Walker,850.48
+296,Bert,848.05
+297,Rue Bennett,845.42
+298,Blanche Devereaux,843.97
+299,Harry Weston,836.57
+300,Fezco,831.74
+301,Kenneth Parcell,830.1700000000001
+302,Tom Wambsgans,817.22
+303,Linda B.,811.22
+304,Buffy Summers,797.91
+305,Beverley L.,781.4
+306,Rosario Salazar,780.0999999999999
+307,James Doakes,767.0
+308,Kermit,764.73
+309,Cigarette Smoking Man,764.19
+310,Norm Peterson,761.0
+311,Carla T.,743.1899999999999
+312,Dar Adal,741.5
+313,Ricky Ricardo,737.2
+314,Gina Cazador,736.1800000000001
+315,Marie S.,729.65
+316,Mike H.,728.99
+317,Serenity,723.97
+318,Dustin H.,723.87
+319,Jenny Piccalo,721.0799999999999
+320,Jules Vaughn,720.73
+321,Sam Seaborn,718.04
+322,Mama Payne,713.73
+323,Karen,712.8000000000001
+324,Eugene O.,712.3
+325,Will B.,710.4200000000001
+326,Phineas Flynn,710.37
+327,Wesley Crusher,707.61
+328,Don Draper,706.28
+329,Carrie Bradshaw,700.03
+330,Troy Barnes,696.31
+331,Scooter,695.1700000000001
+332,Betty Draper,690.08
+333,Fred Rogers,682.31
+334,Peggy Olson,673.9
+335,Tina B.,671.86
+336,X the Owl,670.48
+337,Creed,647.54
+338,Logan Roy,646.47
+339,Quinn Perkins,645.73
+340,Animal,640.8199999999999
+341,Shirley B.,640.72
+342,Sally Draper,639.4300000000001
+343,Huck,639.23
+344,Sophia Burset,635.59
+345,Lisa W.,632.34
+346,Alex Krycek,630.37
+347,Adriana La Cerva,630.0
+348,Stan Winters,629.14
+349,Magnitude,623.13
+350,Dog,619.35
+351,Nicky Nichols,615.6500000000001
+352,Handyman Negri,611.75
+353,Monica Reyes,610.6
+354,Candace Flynn,609.34
+355,Donna Moss,607.11
+356,David Estes,601.8399999999999
+357,Jerry,601.5400000000001
+358,Earnest Marks,600.29
+359,Steve Brady,599.9200000000001
+360,Buford,596.77
+361,Caroline Appleby,596.31
+362,Dot Com,592.36
+363,Janet,592.0
+364,Dean Pelton,591.84
+365,Plankton,583.77
+366,Frank Vernon,581.1800000000001
+367,April Kepner,579.9200000000001
+368,Andy Dwyer,579.87
+369,Fred Mertz,579.61
+370,Paulie Gualtieri,578.15
+371,Tahani Al-Jamil,576.09
+372,Dwight Schrute,575.65
+373,Henrietta Pussycat,572.9
+374,Lt. Columbo,570.59
+375,Billy Abbott,569.09
+376,Maggie,562.4
+377,Mike W.,561.14
+378,Rupert Giles,558.33
+379,Amy S.,556.8499999999999
+380,Cal Jacobs,556.34
+381,Howard C.,555.49
+382,Waldorf,550.9300000000001
+383,Jimmy McGill,545.4300000000001
+384,Big Daddy,543.89
+385,Bubbles,542.38
+386,Maxie Jones,540.1800000000001
+387,Richard Webber,535.71
+388,Josh Lyman,534.37
+389,Bob Belcher,528.86
+390,Hollyhock,526.7199999999999
+391,Regular Sized Rudy,525.16
+392,Gene B.,523.03
+393,Quinn M.,522.42
+394,Jack McFarland,517.3199999999999
+395,Brittany T.,510.02
+396,Dr. Ray Flemming,509.60999999999996
+397,Ferb Fletcher,507.52
+398,River Tam,504.25
+399,James Ford,491.12
+400,Mort,489.98
+401,Miss Piggy,487.68999999999994
+402,Commissioner Halperin,484.58
+403,Lisa S.,483.99
+404,Joanie C.,478.08000000000004
+405,Rita B.,476.14
+406,Mr. McFeely,474.1
+407,Chandler Bing,467.82000000000005
+408,Estelle C.,462.69
+409,Milhouse,459.3
+410,Walter Skinner,455.27000000000004
+411,Jake M.,445.3
+412,Abby Cadabby,445.06000000000006
+413,Angel Batista,443.71
+414,Daniel Tiger,442.52
+415,Jackie Chiles,437.81
+416,Fox Mulder,431.2
+417,Luke Spencer,424.94
+418,Kevin T.,424.01
+419,Brienne,418.98
+420,Buster Bluth,407.37
+421,Gomez Addams,401.29
+422,Alfred Miles,399.21
+423,Alexis D.,398.58
+424,Will Smith,392.33
+425,Arya Stark,386.85999999999996
+426,Audrey Horne,377.0
+427,Red Reznikov,371.02
+428,Pete Campbell,369.32
+429,Tony Soprano,365.52
+430,Marge,360.5
+431,Miranda Bailey,352.28
+432,Daenerys T.,351.33
+433,Angela M.,349.90999999999997
+434,Emily,348.78
+435,Baljeet,346.34
+436,Jeff Winger,340.9
+437,Sierra,338.87
+438,Tracy Jordan,334.5
+439,Julian Bashir,334.36
+440,Pierce H.,333.77
+441,Laura Palmer,333.53999999999996
+442,Saul B.,320.87
+443,Christopher Moltisanti,317.7
+444,John Locke,313.89
+445,Junior Soprano,310.83
+446,Derek Shepherd,309.3
+447,Mack M.,307.71
+448,Stanford Blatch,307.69
+449,Olivia Pope,300.62
+450,Nipsey,299.33
+451,Carly C.,297.3
+452,Anna Devane,295.26
+453,Cliff Clavin,293.03
+454,George Michael,291.01
+455,Ken Franklin,290.85
+456,Lucy Ricardo,290.78
+457,Daria M.,290.68
+458,Harry Goldenblatt,289.59
+459,Sam Malone,285.54
+460,Frank Costanza,279.7
+461,Victor Newman,278.91999999999996
+462,Meredith Grey,278.26
+463,Maddy Perez,278.01
+464,Beverly Crusher,274.73
+465,Pirate Jenny,268.83
+466,Morticia Addams,267.54
+467,Mrs. Puff,257.54
+468,Angela Petrillo,257.44
+469,Perry the Platypus,250.13
+470,Lucas,247.23
+471,Log Lady,244.87
+472,Mr. Krabs,244.24
+473,Shawn,240.59
+474,Claire Littleton,240.48
+475,Princess Carolyn,239.01
+476,Maeby F.,235.02999999999997
+477,Fozzie Bear,234.26
+478,Britta P.,232.05
+479,Jerry Seinfeld,230.08999999999997
+480,James Hurley,229.45999999999998
+481,Pearl Krabs,227.57999999999998
+482,Uncle Leo,223.74
+483,Lucy Moran,211.72
+484,Marion Strong,210.14
+485,Jin Kwon,209.23
+486,Teddy,207.69
+487,P. Buffay,205.26
+488,Swedish Chef,195.5
+489,Sansa S.,194.52
+490,Darius,186.35999999999999
+491,Joey,179.18
+492,Gob Bluth,178.65
+493,Richie C.,173.38
+494,Omar Little,159.51
+495,Angela Abar,158.57999999999998
+496,Leo Markus,148.68
+497,Todd,146.07
+498,Rosa D.,146.06
+499,Lester Freamon,127.98
+500,Louise B.,121.68
+501,Jessica B.,119.46000000000001
+502,Charles B.,117.65
+503,Simon Tam,115.98
+504,Herb Kazzaz,111.47
+505,AJ Soprano,105.76
+506,Jack Shephard,100.91
+507,April L.,99.53
+508,Helen M.,98.61
+509,George Costanza,95.53
+510,Jack Donaghy,93.78
+511,Newman,79.03999999999999
+512,Jane Lane,78.18
+513,Mike E.,77.6
+514,Laurie Blake,75.0
+515,Connor Roy,62.84
