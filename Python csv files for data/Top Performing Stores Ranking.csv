@@ -1,28 +1,28 @@
-,Store ID,Sale Amount,Ranking,State
-0,736,8708119.0,1,Maryland
-1,705,917471.53,2,Colorado
-2,709,640368.11,3,Colorado
-3,734,584675.92,4,Maryland
-4,706,344647.48,5,Colorado
-5,710,337169.61,6,Colorado
-6,703,321197.88,7,Colorado
-7,737,320441.24,8,Maryland
-8,716,319776.13,9,Colorado
-9,735,319394.58,10,Maryland
-10,739,318511.04,11,Maryland
-11,701,317198.67,12,Colorado
-12,733,310099.9,13,Maryland
-13,708,306834.49,14,Colorado
-14,732,303433.61,15,Maryland
-15,707,302660.34,16,Colorado
-16,704,299122.02,17,Colorado
-17,714,298504.41,18,Colorado
-18,738,298074.49,19,Maryland
-19,712,297702.56,20,Colorado
-20,717,294530.76,21,Colorado
-21,711,289514.27,22,Colorado
-22,731,288865.31,23,Maryland
-23,713,284586.13,24,Colorado
-24,702,281182.34,25,Colorado
-25,718,280896.55,26,Colorado
-26,715,279268.94,27,Colorado
+,Store ID,Store Location,Sale Amount,Ranking,State
+0,736,North Harford,8708119.0,1,Maryland
+1,705,Denver,917471.53,2,Colorado
+2,709,Greeley,640368.11,3,Colorado
+3,734,Germantown,584675.92,4,Maryland
+4,706,Englewood,344647.48,5,Colorado
+5,710,Lafayette,337169.61,6,Colorado
+6,703,Boulder,321197.88,7,Colorado
+7,737,Parkville,320441.24,8,Maryland
+8,716,Sedalia,319776.13,9,Colorado
+9,735,Howard,319394.58,10,Maryland
+10,739,Ridgely,318511.04,11,Maryland
+11,701,Aurora,317198.67,12,Colorado
+12,733,Baltimore,310099.9,13,Maryland
+13,708,Grand Junction,306834.49,14,Colorado
+14,732,Back River,303433.61,15,Maryland
+15,707,Fort Collins,302660.34,16,Colorado
+16,704,Castle Rock,299122.02,17,Colorado
+17,714,New Castle,298504.41,18,Colorado
+18,738,Queen Anne's County,298074.49,19,Maryland
+19,712,Loveland,297702.56,20,Colorado
+20,717,Thornton,294530.76,21,Colorado
+21,711,Littleton,289514.27,22,Colorado
+22,731,Annapolis,288865.31,23,Maryland
+23,713,Milliken,284586.13,24,Colorado
+24,702,Berthoud,281182.34,25,Colorado
+25,718,Wheat Ridge,280896.55,26,Colorado
+26,715,Parker,279268.94,27,Colorado
