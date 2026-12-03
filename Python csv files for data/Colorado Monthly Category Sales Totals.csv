@@ -1,289 +1,337 @@
 ,Year Month,Category,Sale Amount
 0,2022-01,Apparel and Merchandise,3632.4
-1,2022-01,Art Supplies,2635.79
+1,2022-01,Art Supplies,2190.92
 2,2022-01,Books (General),959.78
 3,2022-01,Stationery and Supplies,1229.66
-4,2022-01,Technology & Accessories,51086.31
+4,2022-01,Technology & Accessories,50482.81
 5,2022-01,Textbooks,18759.31
-6,2022-02,Apparel and Merchandise,2199.75
-7,2022-02,Art Supplies,3557.03
-8,2022-02,Books (General),1244.91
-9,2022-02,Stationery and Supplies,1028.28
-10,2022-02,Technology & Accessories,55437.16
-11,2022-02,Textbooks,17180.8
-12,2022-03,Apparel and Merchandise,3133.64
-13,2022-03,Art Supplies,2905.69
-14,2022-03,Books (General),1201.73
-15,2022-03,Stationery and Supplies,1029.43
-16,2022-03,Technology & Accessories,59450.9
-17,2022-03,Textbooks,15081.54
-18,2022-04,Apparel and Merchandise,3189.07
-19,2022-04,Art Supplies,2140.42
-20,2022-04,Books (General),1121.48
-21,2022-04,Stationery and Supplies,1069.98
-22,2022-04,Technology & Accessories,61067.94
-23,2022-04,Textbooks,20970.56
-24,2022-05,Apparel and Merchandise,3132.81
-25,2022-05,Art Supplies,3351.79
-26,2022-05,Books (General),734.89
-27,2022-05,Stationery and Supplies,1101.3
-28,2022-05,Technology & Accessories,63897.67
-29,2022-05,Textbooks,23019.22
-30,2022-06,Apparel and Merchandise,2927.67
-31,2022-06,Art Supplies,2031.86
-32,2022-06,Books (General),1230.96
-33,2022-06,Stationery and Supplies,1077.8899999999999
-34,2022-06,Technology & Accessories,62870.8
-35,2022-06,Textbooks,17014.08
-36,2022-07,Apparel and Merchandise,2881.63
-37,2022-07,Art Supplies,3023.8
-38,2022-07,Books (General),1250.28
-39,2022-07,Stationery and Supplies,1076.22
-40,2022-07,Technology & Accessories,65916.14
-41,2022-07,Textbooks,20044.39
-42,2022-08,Apparel and Merchandise,3582.97
-43,2022-08,Art Supplies,2902.74
-44,2022-08,Books (General),1111.02
-45,2022-08,Stationery and Supplies,1159.41
-46,2022-08,Technology & Accessories,60144.88
-47,2022-08,Textbooks,18613.07
-48,2022-09,Apparel and Merchandise,2942.9
-49,2022-09,Art Supplies,3415.76
-50,2022-09,Books (General),1645.85
-51,2022-09,Stationery and Supplies,1087.87
-52,2022-09,Technology & Accessories,56611.33
-53,2022-09,Textbooks,19130.1
-54,2022-10,Apparel and Merchandise,3229.48
-55,2022-10,Art Supplies,3219.44
-56,2022-10,Books (General),1708.09
-57,2022-10,Stationery and Supplies,1106.5
-58,2022-10,Technology & Accessories,48459.92
-59,2022-10,Textbooks,21418.8
-60,2022-11,Apparel and Merchandise,2541.9700000000003
-61,2022-11,Art Supplies,2480.46
-62,2022-11,Books (General),1407.1200000000001
-63,2022-11,Stationery and Supplies,842.55
-64,2022-11,Technology & Accessories,48103.42
-65,2022-11,Textbooks,21834.41
-66,2022-12,Apparel and Merchandise,3636.6
-67,2022-12,Art Supplies,2571.33
-68,2022-12,Books (General),1514.89
-69,2022-12,Stationery and Supplies,1220.09
-70,2022-12,Technology & Accessories,52331.32
-71,2022-12,Textbooks,17414.01
-72,2023-01,Apparel and Merchandise,5488.06
-73,2023-01,Art Supplies,3930.4
-74,2023-01,Books (General),2102.9
-75,2023-01,Stationery and Supplies,1840.79
-76,2023-01,Technology & Accessories,96270.72
-77,2023-01,Textbooks,18047.35
-78,2023-02,Apparel and Merchandise,5924.0
-79,2023-02,Art Supplies,5584.87
-80,2023-02,Books (General),1325.86
-81,2023-02,Stationery and Supplies,1953.7
-82,2023-02,Technology & Accessories,85240.05
-83,2023-02,Textbooks,18836.99
-84,2023-03,Apparel and Merchandise,5457.45
-85,2023-03,Art Supplies,4826.47
-86,2023-03,Books (General),1915.66
-87,2023-03,Stationery and Supplies,1852.99
-88,2023-03,Technology & Accessories,80893.27
-89,2023-03,Textbooks,19280.61
-90,2023-04,Apparel and Merchandise,6244.63
-91,2023-04,Art Supplies,5650.29
-92,2023-04,Books (General),2503.32
-93,2023-04,Stationery and Supplies,2176.74
-94,2023-04,Technology & Accessories,95946.71
-95,2023-04,Textbooks,19843.16
-96,2023-05,Apparel and Merchandise,5369.74
-97,2023-05,Art Supplies,5529.23
-98,2023-05,Books (General),2034.94
-99,2023-05,Stationery and Supplies,1628.7
-100,2023-05,Technology & Accessories,92938.97
-101,2023-05,Textbooks,19604.83
-102,2023-06,Apparel and Merchandise,5570.79
-103,2023-06,Art Supplies,4204.85
-104,2023-06,Books (General),2107.58
-105,2023-06,Stationery and Supplies,1598.18
-106,2023-06,Technology & Accessories,75351.12
-107,2023-06,Textbooks,22210.37
-108,2023-07,Apparel and Merchandise,6184.36
-109,2023-07,Art Supplies,6746.92
-110,2023-07,Books (General),1641.01
-111,2023-07,Stationery and Supplies,1642.36
-112,2023-07,Technology & Accessories,94947.86
-113,2023-07,Textbooks,26934.65
-114,2023-08,Apparel and Merchandise,5650.73
-115,2023-08,Art Supplies,5277.09
-116,2023-08,Books (General),2003.58
-117,2023-08,Stationery and Supplies,1875.11
-118,2023-08,Technology & Accessories,89396.94
-119,2023-08,Textbooks,29234.48
-120,2023-09,Apparel and Merchandise,4982.97
-121,2023-09,Art Supplies,4476.38
-122,2023-09,Books (General),1869.67
-123,2023-09,Stationery and Supplies,1510.31
-124,2023-09,Technology & Accessories,95429.33
-125,2023-09,Textbooks,29527.46
-126,2023-10,Apparel and Merchandise,4774.92
-127,2023-10,Art Supplies,4357.75
-128,2023-10,Books (General),1726.41
-129,2023-10,Stationery and Supplies,1710.44
-130,2023-10,Technology & Accessories,83385.92
-131,2023-10,Textbooks,23496.1
-132,2023-11,Apparel and Merchandise,5208.09
-133,2023-11,Art Supplies,4653.34
-134,2023-11,Books (General),2262.57
-135,2023-11,Stationery and Supplies,1782.42
-136,2023-11,Technology & Accessories,81940.25
-137,2023-11,Textbooks,27199.19
-138,2023-12,Apparel and Merchandise,5960.22
-139,2023-12,Art Supplies,4661.75
-140,2023-12,Books (General),1860.21
-141,2023-12,Stationery and Supplies,1918.1399999999999
-142,2023-12,Technology & Accessories,70025.24
-143,2023-12,Textbooks,28495.15
-144,2024-01,Apparel and Merchandise,6636.16
-145,2024-01,Art Supplies,6249.44
-146,2024-01,Books (General),1487.43
-147,2024-01,Stationery and Supplies,2144.59
-148,2024-01,Technology & Accessories,94414.21
-149,2024-01,Textbooks,20397.920000000002
-150,2024-02,Apparel and Merchandise,4979.77
-151,2024-02,Art Supplies,4283.45
-152,2024-02,Books (General),1801.6100000000001
-153,2024-02,Stationery and Supplies,1732.58
-154,2024-02,Technology & Accessories,73898.37
-155,2024-02,Textbooks,18603.73
-156,2024-03,Apparel and Merchandise,6553.73
-157,2024-03,Art Supplies,5859.79
-158,2024-03,Books (General),2503.32
-159,2024-03,Stationery and Supplies,2265.29
-160,2024-03,Technology & Accessories,96788.0
-161,2024-03,Textbooks,20382.92
-162,2024-04,Apparel and Merchandise,5060.64
-163,2024-04,Art Supplies,5319.73
-164,2024-04,Books (General),2034.94
-165,2024-04,Stationery and Supplies,1540.1499999999999
-166,2024-04,Technology & Accessories,92097.68000000001
-167,2024-04,Textbooks,19065.07
-168,2024-05,Apparel and Merchandise,5626.71
-169,2024-05,Art Supplies,4403.05
-170,2024-05,Books (General),2176.4
-171,2024-05,Stationery and Supplies,1640.71
-172,2024-05,Technology & Accessories,80014.16
-173,2024-05,Textbooks,22873.49
-174,2024-06,Apparel and Merchandise,6128.4400000000005
-175,2024-06,Art Supplies,6548.72
-176,2024-06,Books (General),1572.19
-177,2024-06,Stationery and Supplies,1599.83
-178,2024-06,Technology & Accessories,90284.82
-179,2024-06,Textbooks,26271.53
-180,2024-07,Apparel and Merchandise,5650.73
-181,2024-07,Art Supplies,5277.09
-182,2024-07,Books (General),2003.58
-183,2024-07,Stationery and Supplies,1875.11
-184,2024-07,Technology & Accessories,89396.94
-185,2024-07,Textbooks,29234.48
-186,2024-08,Apparel and Merchandise,5089.51
-187,2024-08,Art Supplies,4539.34
-188,2024-08,Books (General),1890.03
-189,2024-08,Stationery and Supplies,1560.6499999999999
-190,2024-08,Technology & Accessories,97266.3
-191,2024-08,Textbooks,29773.16
-192,2024-09,Apparel and Merchandise,4668.38
-193,2024-09,Art Supplies,4294.79
-194,2024-09,Books (General),1706.05
-195,2024-09,Stationery and Supplies,1660.1
-196,2024-09,Technology & Accessories,81548.95
-197,2024-09,Textbooks,23250.4
-198,2024-10,Apparel and Merchandise,5434.43
-199,2024-10,Art Supplies,4770.8
-200,2024-10,Books (General),2274.69
-201,2024-10,Stationery and Supplies,1813.35
-202,2024-10,Technology & Accessories,82761.61
-203,2024-10,Textbooks,28067.7
-204,2024-11,Apparel and Merchandise,5733.88
-205,2024-11,Art Supplies,4544.29
-206,2024-11,Books (General),1848.09
-207,2024-11,Stationery and Supplies,1887.21
-208,2024-11,Technology & Accessories,69203.88
-209,2024-11,Textbooks,27626.64
-210,2024-12,Apparel and Merchandise,5488.06
-211,2024-12,Art Supplies,3930.4
-212,2024-12,Books (General),2102.9
-213,2024-12,Stationery and Supplies,1840.79
-214,2024-12,Technology & Accessories,96270.72
-215,2024-12,Textbooks,18047.35
-216,2025-01,Apparel and Merchandise,11060.32
-217,2025-01,Art Supplies,10937.61
-218,2025-01,Books (General),3653.6
-219,2025-01,Stationery and Supplies,3888.98
-220,2025-01,Technology & Accessories,138621.67
-221,2025-01,Textbooks,14284.15
-222,2025-02,Apparel and Merchandise,9009.19
-223,2025-02,Art Supplies,8239.09
-224,2025-02,Books (General),2918.32
-225,2025-02,Stationery and Supplies,3067.68
-226,2025-02,Technology & Accessories,131269.65
-227,2025-02,Textbooks,12443.31
-228,2025-03,Apparel and Merchandise,9456.37
-229,2025-03,Art Supplies,9994.92
-230,2025-03,Books (General),3839.4
-231,2025-03,Stationery and Supplies,3185.88
-232,2025-03,Technology & Accessories,136640.48
-233,2025-03,Textbooks,21365.7
-234,2025-04,Apparel and Merchandise,12929.77
-235,2025-04,Art Supplies,13034.82
-236,2025-04,Books (General),4480.54
-237,2025-04,Stationery and Supplies,4856.19
-238,2025-04,Technology & Accessories,102381.4
-239,2025-04,Textbooks,32895.31
-240,2025-05,Apparel and Merchandise,14308.74
-241,2025-05,Art Supplies,13736.48
-242,2025-05,Books (General),5341.24
-243,2025-05,Stationery and Supplies,4509.87
-244,2025-05,Technology & Accessories,118406.29
-245,2025-05,Textbooks,31827.87
-246,2025-06,Apparel and Merchandise,14545.92
-247,2025-06,Art Supplies,12492.81
-248,2025-06,Books (General),4565.54
-249,2025-06,Stationery and Supplies,4538.95
-250,2025-06,Technology & Accessories,99140.64
-251,2025-06,Textbooks,33683.38
-252,2025-07,Apparel and Merchandise,9013.64
-253,2025-07,Art Supplies,7006.09
-254,2025-07,Books (General),3243.61
-255,2025-07,Stationery and Supplies,2958.09
-256,2025-07,Technology & Accessories,156807.08
-257,2025-07,Textbooks,26449.08
-258,2025-08,Apparel and Merchandise,8361.8
-259,2025-08,Art Supplies,9028.96
-260,2025-08,Books (General),2998.39
-261,2025-08,Stationery and Supplies,2709.34
-262,2025-08,Technology & Accessories,161517.13
-263,2025-08,Textbooks,26359.36
-264,2025-09,Apparel and Merchandise,8783.94
-265,2025-09,Art Supplies,8328.27
-266,2025-09,Books (General),3120.1
-267,2025-09,Stationery and Supplies,2523.5699999999997
-268,2025-09,Technology & Accessories,150733.42
-269,2025-09,Textbooks,23670.13
-270,2025-10,Apparel and Merchandise,13414.3
-271,2025-10,Art Supplies,11842.2
-272,2025-10,Books (General),4909.59
-273,2025-10,Stationery and Supplies,4294.84
-274,2025-10,Technology & Accessories,257001.19
-275,2025-10,Textbooks,40580.5
-276,2025-11,Apparel and Merchandise,8109.53
-277,2025-11,Art Supplies,8613.07
-278,2025-11,Books (General),3130.52
-279,2025-11,Stationery and Supplies,2916.37
-280,2025-11,Technology & Accessories,175539.2
-281,2025-11,Textbooks,23062.18
-282,2025-12,Apparel and Merchandise,9668.7
-283,2025-12,Art Supplies,8728.44
-284,2025-12,Books (General),3320.63
-285,2025-12,Stationery and Supplies,2953.44
-286,2025-12,Technology & Accessories,154975.51
-287,2025-12,Textbooks,29740.8
+6,2022-01,Unkown,696.1
+7,2022-02,Apparel and Merchandise,2199.75
+8,2022-02,Art Supplies,2917.94
+9,2022-02,Books (General),1244.91
+10,2022-02,Stationery and Supplies,1028.28
+11,2022-02,Technology & Accessories,54833.66
+12,2022-02,Textbooks,17180.8
+13,2022-02,Unkown,910.35
+14,2022-03,Apparel and Merchandise,3133.64
+15,2022-03,Art Supplies,2498.27
+16,2022-03,Books (General),1201.73
+17,2022-03,Stationery and Supplies,1029.43
+18,2022-03,Technology & Accessories,58847.4
+19,2022-03,Textbooks,15081.54
+20,2022-03,Unkown,724.35
+21,2022-04,Apparel and Merchandise,3189.07
+22,2022-04,Art Supplies,1746.08
+23,2022-04,Books (General),1121.48
+24,2022-04,Stationery and Supplies,1069.98
+25,2022-04,Technology & Accessories,61067.94
+26,2022-04,Textbooks,20970.56
+27,2022-04,Unkown,185.2
+28,2022-05,Apparel and Merchandise,3132.81
+29,2022-05,Art Supplies,2766.1
+30,2022-05,Books (General),734.89
+31,2022-05,Stationery and Supplies,1101.3
+32,2022-05,Technology & Accessories,62087.17
+33,2022-05,Textbooks,23019.22
+34,2022-05,Unkown,2051.4
+35,2022-06,Apparel and Merchandise,2927.67
+36,2022-06,Art Supplies,1565.7
+37,2022-06,Books (General),1230.96
+38,2022-06,Stationery and Supplies,1077.8899999999999
+39,2022-06,Technology & Accessories,62267.3
+40,2022-06,Textbooks,17014.08
+41,2022-06,Unkown,764.1
+42,2022-07,Apparel and Merchandise,2881.63
+43,2022-07,Art Supplies,2586.08
+44,2022-07,Books (General),1250.28
+45,2022-07,Stationery and Supplies,1076.22
+46,2022-07,Technology & Accessories,65312.64
+47,2022-07,Textbooks,20044.39
+48,2022-07,Unkown,897.25
+49,2022-08,Apparel and Merchandise,3582.97
+50,2022-08,Art Supplies,2366.71
+51,2022-08,Books (General),1111.02
+52,2022-08,Stationery and Supplies,1159.41
+53,2022-08,Technology & Accessories,60144.88
+54,2022-08,Textbooks,18613.07
+55,2022-08,Unkown,80.3
+56,2022-09,Apparel and Merchandise,2942.9
+57,2022-09,Art Supplies,2615.14
+58,2022-09,Books (General),1645.85
+59,2022-09,Stationery and Supplies,1087.87
+60,2022-09,Technology & Accessories,55404.33
+61,2022-09,Textbooks,19130.1
+62,2022-09,Unkown,1379.9
+63,2022-10,Apparel and Merchandise,3229.48
+64,2022-10,Art Supplies,2666.97
+65,2022-10,Books (General),1708.09
+66,2022-10,Stationery and Supplies,1106.5
+67,2022-10,Technology & Accessories,48459.92
+68,2022-10,Textbooks,21418.8
+69,2022-10,Unkown,117.2
+70,2022-11,Apparel and Merchandise,2541.9700000000003
+71,2022-11,Art Supplies,1897.6399999999999
+72,2022-11,Books (General),1407.1200000000001
+73,2022-11,Stationery and Supplies,842.55
+74,2022-11,Technology & Accessories,48103.42
+75,2022-11,Textbooks,21834.41
+76,2022-11,Unkown,292.95
+77,2022-12,Apparel and Merchandise,3636.6
+78,2022-12,Art Supplies,2160.82
+79,2022-12,Books (General),1514.89
+80,2022-12,Stationery and Supplies,1220.09
+81,2022-12,Technology & Accessories,51727.82
+82,2022-12,Textbooks,17414.01
+83,2022-12,Unkown,867.4
+84,2023-01,Apparel and Merchandise,5488.06
+85,2023-01,Art Supplies,3110.62
+86,2023-01,Books (General),2102.9
+87,2023-01,Stationery and Supplies,1840.79
+88,2023-01,Technology & Accessories,95063.72
+89,2023-01,Textbooks,18047.35
+90,2023-01,Unkown,1444.25
+91,2023-02,Apparel and Merchandise,5924.0
+92,2023-02,Art Supplies,4578.8
+93,2023-02,Books (General),1325.86
+94,2023-02,Stationery and Supplies,1953.7
+95,2023-02,Technology & Accessories,84033.05
+96,2023-02,Textbooks,18836.99
+97,2023-02,Unkown,1513.05
+98,2023-03,Apparel and Merchandise,5457.45
+99,2023-03,Art Supplies,3674.27
+100,2023-03,Books (General),1915.66
+101,2023-03,Stationery and Supplies,1852.99
+102,2023-03,Technology & Accessories,79686.27
+103,2023-03,Textbooks,19280.61
+104,2023-03,Unkown,1468.85
+105,2023-04,Apparel and Merchandise,6244.63
+106,2023-04,Art Supplies,4563.12
+107,2023-04,Books (General),2503.32
+108,2023-04,Stationery and Supplies,2176.74
+109,2023-04,Technology & Accessories,95343.21
+110,2023-04,Textbooks,19843.16
+111,2023-04,Unkown,1161.1499999999999
+112,2023-05,Apparel and Merchandise,5369.74
+113,2023-05,Art Supplies,4319.67
+114,2023-05,Books (General),2034.94
+115,2023-05,Stationery and Supplies,1628.7
+116,2023-05,Technology & Accessories,89317.97
+117,2023-05,Textbooks,19604.83
+118,2023-05,Unkown,3925.45
+119,2023-06,Apparel and Merchandise,5570.79
+120,2023-06,Art Supplies,3654.46
+121,2023-06,Books (General),2107.58
+122,2023-06,Stationery and Supplies,1598.18
+123,2023-06,Technology & Accessories,73540.62
+124,2023-06,Textbooks,22210.37
+125,2023-06,Unkown,2063.7
+126,2023-07,Apparel and Merchandise,6184.36
+127,2023-07,Art Supplies,5426.85
+128,2023-07,Books (General),1641.01
+129,2023-07,Stationery and Supplies,1642.36
+130,2023-07,Technology & Accessories,94344.36
+131,2023-07,Textbooks,26934.65
+132,2023-07,Unkown,897.25
+133,2023-08,Apparel and Merchandise,5650.73
+134,2023-08,Art Supplies,4405.0
+135,2023-08,Books (General),2003.58
+136,2023-08,Stationery and Supplies,1875.11
+137,2023-08,Technology & Accessories,89396.94
+138,2023-08,Textbooks,29234.48
+139,2023-08,Unkown,370.4
+140,2023-09,Apparel and Merchandise,4982.97
+141,2023-09,Art Supplies,3463.56
+142,2023-09,Books (General),1869.67
+143,2023-09,Stationery and Supplies,1510.31
+144,2023-09,Technology & Accessories,94825.83
+145,2023-09,Textbooks,29527.46
+146,2023-09,Unkown,842.8
+147,2023-10,Apparel and Merchandise,4774.92
+148,2023-10,Art Supplies,3581.01
+149,2023-10,Books (General),1726.41
+150,2023-10,Stationery and Supplies,1710.44
+151,2023-10,Technology & Accessories,82178.92
+152,2023-10,Textbooks,23496.1
+153,2023-10,Unkown,1445.5
+154,2023-11,Apparel and Merchandise,5208.09
+155,2023-11,Art Supplies,3562.9
+156,2023-11,Books (General),2262.57
+157,2023-11,Stationery and Supplies,1782.42
+158,2023-11,Technology & Accessories,81940.25
+159,2023-11,Textbooks,27199.19
+160,2023-11,Unkown,172.1
+161,2023-12,Apparel and Merchandise,5960.22
+162,2023-12,Art Supplies,3752.79
+163,2023-12,Books (General),1860.21
+164,2023-12,Stationery and Supplies,1918.1399999999999
+165,2023-12,Technology & Accessories,69421.74
+166,2023-12,Textbooks,28495.15
+167,2023-12,Unkown,1030.3999999999999
+168,2024-01,Apparel and Merchandise,6636.16
+169,2024-01,Art Supplies,5081.72
+170,2024-01,Books (General),1487.43
+171,2024-01,Stationery and Supplies,2144.59
+172,2024-01,Technology & Accessories,92000.21
+173,2024-01,Textbooks,20397.920000000002
+174,2024-01,Unkown,2759.8
+175,2024-02,Apparel and Merchandise,4979.77
+176,2024-02,Art Supplies,3292.9
+177,2024-02,Books (General),1801.6100000000001
+178,2024-02,Stationery and Supplies,1732.58
+179,2024-02,Technology & Accessories,73294.87
+180,2024-02,Textbooks,18603.73
+181,2024-02,Unkown,865.3499999999999
+182,2024-03,Apparel and Merchandise,6553.73
+183,2024-03,Art Supplies,4704.4400000000005
+184,2024-03,Books (General),2503.32
+185,2024-03,Stationery and Supplies,2265.29
+186,2024-03,Technology & Accessories,96184.5
+187,2024-03,Textbooks,20382.92
+188,2024-03,Unkown,1214.0
+189,2024-04,Apparel and Merchandise,5060.64
+190,2024-04,Art Supplies,4178.35
+191,2024-04,Books (General),2034.94
+192,2024-04,Stationery and Supplies,1540.1499999999999
+193,2024-04,Technology & Accessories,88476.68000000001
+194,2024-04,Textbooks,19065.07
+195,2024-04,Unkown,3872.6
+196,2024-05,Apparel and Merchandise,5626.71
+197,2024-05,Art Supplies,3852.66
+198,2024-05,Books (General),2176.4
+199,2024-05,Stationery and Supplies,1640.71
+200,2024-05,Technology & Accessories,78203.66
+201,2024-05,Textbooks,22873.49
+202,2024-05,Unkown,2063.7
+203,2024-06,Apparel and Merchandise,6128.4400000000005
+204,2024-06,Art Supplies,5228.65
+205,2024-06,Books (General),1572.19
+206,2024-06,Stationery and Supplies,1599.83
+207,2024-06,Technology & Accessories,89681.32
+208,2024-06,Textbooks,26271.53
+209,2024-06,Unkown,897.25
+210,2024-07,Apparel and Merchandise,5650.73
+211,2024-07,Art Supplies,4405.0
+212,2024-07,Books (General),2003.58
+213,2024-07,Stationery and Supplies,1875.11
+214,2024-07,Technology & Accessories,89396.94
+215,2024-07,Textbooks,29234.48
+216,2024-07,Unkown,370.4
+217,2024-08,Apparel and Merchandise,5089.51
+218,2024-08,Art Supplies,3526.52
+219,2024-08,Books (General),1890.03
+220,2024-08,Stationery and Supplies,1560.6499999999999
+221,2024-08,Technology & Accessories,96662.8
+222,2024-08,Textbooks,29773.16
+223,2024-08,Unkown,882.55
+224,2024-09,Apparel and Merchandise,4668.38
+225,2024-09,Art Supplies,3518.05
+226,2024-09,Books (General),1706.05
+227,2024-09,Stationery and Supplies,1660.1
+228,2024-09,Technology & Accessories,80341.95
+229,2024-09,Textbooks,23250.4
+230,2024-09,Unkown,1405.75
+231,2024-10,Apparel and Merchandise,5434.43
+232,2024-10,Art Supplies,3680.36
+233,2024-10,Books (General),2274.69
+234,2024-10,Stationery and Supplies,1813.35
+235,2024-10,Technology & Accessories,82761.61
+236,2024-10,Textbooks,28067.7
+237,2024-10,Unkown,172.1
+238,2024-11,Apparel and Merchandise,5733.88
+239,2024-11,Art Supplies,3635.33
+240,2024-11,Books (General),1848.09
+241,2024-11,Stationery and Supplies,1887.21
+242,2024-11,Technology & Accessories,68600.38
+243,2024-11,Textbooks,27626.64
+244,2024-11,Unkown,1030.3999999999999
+245,2024-12,Apparel and Merchandise,5488.06
+246,2024-12,Art Supplies,3110.62
+247,2024-12,Books (General),2102.9
+248,2024-12,Stationery and Supplies,1840.79
+249,2024-12,Technology & Accessories,95063.72
+250,2024-12,Textbooks,18047.35
+251,2024-12,Unkown,1444.25
+252,2025-01,Apparel and Merchandise,11060.32
+253,2025-01,Art Supplies,9056.88
+254,2025-01,Books (General),3653.6
+255,2025-01,Stationery and Supplies,3888.98
+256,2025-01,Technology & Accessories,133793.67
+257,2025-01,Textbooks,14284.15
+258,2025-01,Unkown,5268.45
+259,2025-02,Apparel and Merchandise,9009.19
+260,2025-02,Art Supplies,6455.15
+261,2025-02,Books (General),2918.32
+262,2025-02,Stationery and Supplies,3067.68
+263,2025-02,Technology & Accessories,130666.15
+264,2025-02,Textbooks,12443.31
+265,2025-02,Unkown,1166.4
+266,2025-03,Apparel and Merchandise,9456.37
+267,2025-03,Art Supplies,7972.7300000000005
+268,2025-03,Books (General),3839.4
+269,2025-03,Stationery and Supplies,3185.88
+270,2025-03,Technology & Accessories,131812.48
+271,2025-03,Textbooks,21365.7
+272,2025-03,Unkown,5511.75
+273,2025-04,Apparel and Merchandise,12929.77
+274,2025-04,Art Supplies,10587.15
+275,2025-04,Books (General),4480.54
+276,2025-04,Stationery and Supplies,4856.19
+277,2025-04,Technology & Accessories,100570.9
+278,2025-04,Textbooks,32895.31
+279,2025-04,Unkown,2534.0
+280,2025-05,Apparel and Merchandise,14308.74
+281,2025-05,Art Supplies,11079.5
+282,2025-05,Books (General),5341.24
+283,2025-05,Stationery and Supplies,4509.87
+284,2025-05,Technology & Accessories,117199.29
+285,2025-05,Textbooks,31827.87
+286,2025-05,Unkown,2052.15
+287,2025-06,Apparel and Merchandise,14545.92
+288,2025-06,Art Supplies,10249.86
+289,2025-06,Books (General),4565.54
+290,2025-06,Stationery and Supplies,4538.95
+291,2025-06,Technology & Accessories,98537.14
+292,2025-06,Textbooks,33683.38
+293,2025-06,Unkown,1125.85
+294,2025-07,Apparel and Merchandise,9013.64
+295,2025-07,Art Supplies,5608.58
+296,2025-07,Books (General),3243.61
+297,2025-07,Stationery and Supplies,2958.09
+298,2025-07,Technology & Accessories,156203.58
+299,2025-07,Textbooks,26449.08
+300,2025-07,Unkown,1164.0
+301,2025-08,Apparel and Merchandise,8361.8
+302,2025-08,Art Supplies,7122.46
+303,2025-08,Books (General),2998.39
+304,2025-08,Stationery and Supplies,2709.34
+305,2025-08,Technology & Accessories,158499.63
+306,2025-08,Textbooks,26359.36
+307,2025-08,Unkown,3540.65
+308,2025-09,Apparel and Merchandise,8783.94
+309,2025-09,Art Supplies,6763.03
+310,2025-09,Books (General),3120.1
+311,2025-09,Stationery and Supplies,2523.5699999999997
+312,2025-09,Technology & Accessories,148922.92
+313,2025-09,Textbooks,23670.13
+314,2025-09,Unkown,2331.25
+315,2025-10,Apparel and Merchandise,13414.3
+316,2025-10,Art Supplies,9833.9
+317,2025-10,Books (General),4909.59
+318,2025-10,Stationery and Supplies,4294.84
+319,2025-10,Technology & Accessories,253983.69
+320,2025-10,Textbooks,40580.5
+321,2025-10,Unkown,3746.0
+322,2025-11,Apparel and Merchandise,8109.53
+323,2025-11,Art Supplies,6813.53
+324,2025-11,Books (General),3130.52
+325,2025-11,Stationery and Supplies,2916.37
+326,2025-11,Technology & Accessories,173728.7
+327,2025-11,Textbooks,23062.18
+328,2025-11,Unkown,2479.9
+329,2025-12,Apparel and Merchandise,9668.7
+330,2025-12,Art Supplies,7120.62
+331,2025-12,Books (General),3320.63
+332,2025-12,Stationery and Supplies,2953.44
+333,2025-12,Technology & Accessories,153165.01
+334,2025-12,Textbooks,29740.8
+335,2025-12,Unkown,2302.55
